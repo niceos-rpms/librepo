@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "librepo",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.20.0-1",
+        "old": "1.20.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "librepo",
+        "old": "librepo"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.20.0",
+        "old": "1.20.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "librepo-1.20.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "8acaf17da16510da285fa06a4600694250979375b95f4220acd7e8f2bae22343",
+      "exists_in_core": true,
+      "new_sha256": "8acaf17da16510da285fa06a4600694250979375b95f4220acd7e8f2bae22343",
+      "old_lock_sha256": "8acaf17da16510da285fa06a4600694250979375b95f4220acd7e8f2bae22343"
+    },
+    "spec_file": "librepo.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "librepo",
+  "run_id": "20260427T175349Z"
+}
